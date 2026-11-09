@@ -28,7 +28,7 @@
 
 # Offline DAoC — single-player Dark Age of Camelot with bots
 
-(THIS PROJECT IS ON HOLD, NO FURTHER UPDATES)
+(THIS PROJECT IS ON HOLD, NO FURTHER UPDATES I AM FULLY FOCUSED ON https://github.com/shadowofze/OfflineDAoC-True165 FOR THE TIME BEING)
 
 Offline DAoC is a local, single-player Dark Age of Camelot (Classic + Shrouded Isles, 1.65 rules)
 that runs entirely on your own PC. The world is filled with autonomous gamebots that level,
