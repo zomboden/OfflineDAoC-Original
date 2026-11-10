@@ -35,7 +35,7 @@ that runs entirely on your own PC. The world is filled with autonomous gamebots 
 group, trade and fight on their own, and you can recruit companion bots to adventure with you.
 
 It is a community project built on the open-source [OpenDAoC](https://github.com/OpenDAoC/OpenDAoC-Core)
-server. Everything it adds to OpenDAoC, and the whole new client, was written by AI tools (Codex, then Claude). The
+server, which grew from [Dawn of Light](https://github.com/Dawn-of-Light/DOLSharp). Everything it adds to OpenDAoC, and the whole new client, was written by AI tools (Codex, then Claude). The
 project owner, who has no game development or coding experience, directed and play-tested it. It is not an official
 DAoC product and is not for sale.
 
@@ -149,6 +149,18 @@ example `release/v0.36` and `v0.36b`), so older code is always there to compare.
 - **Forking:** you don't need permission to fork this repository and make it your own. Keep the
   existing licenses and credits ([THIRD_PARTY.md](THIRD_PARTY.md)).
 
+## Built on OpenDAoC and Dawn of Light
+
+The server is a modified [OpenDAoC](https://github.com/OpenDAoC/OpenDAoC-Core), which itself grew from
+[Dawn of Light](https://github.com/Dawn-of-Light/DOLSharp) (DOL), the long-running open-source DAoC server emulator.
+Their combat, spell, item, quest and world systems are the foundation everything here is built on, and their GPL
+license and credits carry over to this project. Offline DAoC adds the gamebots, the companion bots, the launcher and
+its own systems on top.
+
+The original game client is Dark Age of Camelot's own, by Mythic Entertainment (now Broadsword Online Games). It
+is not part of Dawn of Light or OpenDAoC and is not authored by this project; the new client (0.37c) is built in
+Godot 4 and draws its content from the original client's files.
+
 ## Good to know
 
 - **What the download includes:**
@@ -178,6 +190,11 @@ example `release/v0.36` and `v0.36b`), so older code is always there to compare.
 
 [![Optional Hibernian Sluaghbinder class](https://i.ytimg.com/vi/EowrCcjigBY/hqdefault.jpg)](https://www.youtube.com/watch?v=EowrCcjigBY)
 [![Raids and realm events](https://i.ytimg.com/vi/zmh7YkajRx0/hqdefault.jpg)](https://www.youtube.com/watch?v=zmh7YkajRx0)
+
+## License
+
+The server is licensed under the [GNU General Public License v3](LICENSE), like the OpenDAoC and Dawn of Light
+code it is based on. Other parts keep their own licenses; see [THIRD_PARTY.md](THIRD_PARTY.md).
 
 ## Changes
 
