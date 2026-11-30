@@ -10,9 +10,9 @@ The archive starts with the first published source import on September 15, 2026.
 
 | Edition | Client and class setup |
 | --- | --- |
-| [v0.37](../../tree/v0.37) | Original client and the Classic + Shrouded Isles classes |
-| [v0.37b](../../tree/v0.37b) | Original client with the custom Hibernian Sluaghbinder class |
-| [v0.37c](../../tree/v0.37c) | Godot client alongside the original client, sharing the same world and progression |
+| [v0.37](https://github.com/zomboden/OfflineDAoC-Original/tree/v0.37) | Original client and the Classic + Shrouded Isles classes |
+| [v0.37b](https://github.com/zomboden/OfflineDAoC-Original/tree/v0.37b) | Original client with the custom Hibernian Sluaghbinder class |
+| [v0.37c](https://github.com/zomboden/OfflineDAoC-Original/tree/v0.37c) | Godot client alongside the original client, sharing the same world and progression |
 
 ## Source and releases
 
