@@ -1,3 +1,14 @@
+> **Disclaimer.** Dark Age of Camelot is the intellectual property of Electronic Arts and Broadsword Online Games.
+> The original game client, textures, models, sounds, and other game assets belong to their respective rights holders.
+> Offline DAoC is a free, non-commercial fan project, unaffiliated with either company and without their endorsement.
+> I have never accepted donations or made any money from this project.
+>
+> This archive preserves a fan project about the 2002–2003 era of Dark Age of Camelot. The current official game is available from [Dark Age of Camelot](https://www.darkageofcamelot.com/).
+
+> [!IMPORTANT]
+> **This is an AI-made project.** Codex and then Claude wrote the custom code. I directed the work and play-tested it.
+> This repository preserves the original project's source and history. My active development and playable Godot releases are on [Offline DAoC True 1.65](https://github.com/zomboden/OfflineDAoC-True165/releases/latest).
+
 # OfflineDAoC Original
 
 This is the source archive of the original **Offline DAoC** project, a single-player Dark Age of Camelot setup for Classic and Shrouded Isles with autonomous gamebots and recruitable companions. It includes the OpenDAoC-based server, the Windows launcher and tools, and the Godot 4 client source and content pipeline.
